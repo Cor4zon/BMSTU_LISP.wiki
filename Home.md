@@ -1,5 +1,9 @@
 **Q&A.**
 
+* https://en.wikipedia.org/wiki/Common_Lisp#The_function_namespace
+
+
+
 1. как работает функция apply
 
 2. зачем нужно #'
@@ -15,3 +19,6 @@
 * https://ru.wikipedia.org/wiki/Пространство_имён_(программирование)#Java
 
 4. какие пространства имен в лисп
+
+* https://coderoad.ru/1020968/Отдельные-пространства-имен-для-функций-и-переменных-в-общей-Lisp-против-схемы
+
